@@ -1,0 +1,121 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin:0;
+    background: linear-gradient(120deg,#eef2ff,#dbeafe);
+    color:#333;
+}
+
+/* HERO SECTION */
+
+.hero{
+    text-align:center;
+    padding:80px 20px;
+    background: linear-gradient(135deg,#6366f1,#3b82f6);
+    color:white;
+}
+
+.hero h1{
+    font-size:48px;
+    margin-bottom:10px;
+}
+
+.tagline{
+    font-size:18px;
+    opacity:0.9;
+}
+
+.github-btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 24px;
+    background:white;
+    color:#2563eb;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.github-btn:hover{
+    background:#e0e7ff;
+}
+
+/* SECTIONS */
+
+section{
+    max-width:900px;
+    margin:auto;
+    padding:50px 25px;
+}
+
+/* HEADINGS */
+
+h2{
+    text-align:center;
+    margin-bottom:30px;
+    color:#1e3a8a;
+}
+
+/* SKILLS */
+
+.skills{
+    text-align:center;
+}
+
+.skill-box{
+    display:inline-block;
+    background:#e0e7ff;
+    padding:12px 20px;
+    margin:10px;
+    border-radius:25px;
+    font-weight:bold;
+    color:#1e40af;
+    transition:0.3s;
+}
+
+.skill-box:hover{
+    background:#c7d2fe;
+    transform:scale(1.05);
+}
+
+/* PROJECT CARDS */
+
+.project-card{
+    background:white;
+    padding:25px;
+    margin-top:25px;
+    border-radius:12px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+.project-card:hover{
+    transform:translateY(-6px);
+}
+
+.project-card h3{
+    color:#2563eb;
+}
+
+/* ABOUT HIGHLIGHT */
+
+.highlight{
+    margin-top:15px;
+    font-style:italic;
+    color:#2563eb;
+}
+
+/* CONTACT */
+
+.contact{
+    text-align:center;
+}
+
+/* FOOTER */
+
+footer{
+    text-align:center;
+    padding:25px;
+    background:#2563eb;
+    color:white;
+}
