@@ -1,0 +1,124 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Outfit:wght@300;400;500;600&display=swap');
+
+:root {
+  --bg-color: #FBF9F4;
+  --text-color: #2D1B14;
+  --accent-color: #A68B67;
+  --primary-font: 'Outfit', sans-serif;
+  --serif-font: 'Cormorant Garamond', serif;
+  --transition-smooth: all 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+  --container-width: 1200px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  font-family: var(--primary-font);
+  line-height: 1.6;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+section {
+  padding: 100px 5%;
+  max-width: var(--container-width);
+  margin: 0 auto;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--serif-font);
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: var(--transition-smooth);
+}
+
+ul {
+  list-style: none;
+}
+
+/* Utilities */
+.text-serif {
+  font-family: var(--serif-font);
+}
+
+.italic {
+  font-style: italic;
+}
+
+.uppercase {
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+}
+
+.text-small {
+  font-size: 0.8rem;
+}
+
+.opacity-70 {
+  opacity: 0.7;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-color);
+}
+
+/* Form Styles */
+.form-group {
+  margin-bottom: 30px;
+  text-align: left;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 10px;
+}
+
+.form-input {
+  width: 100%;
+  padding: 15px 0;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid rgba(45, 27, 20, 0.3);
+  font-family: var(--primary-font);
+  font-size: 1rem;
+  color: var(--text-color);
+  transition: var(--transition-smooth);
+}
+
+.form-input:focus {
+  outline: none;
+  border-bottom-color: var(--text-color);
+}
+
+.submit-btn {
+  background: var(--text-color);
+  color: var(--bg-color);
+  border: none;
+  padding: 15px 40px;
+  font-family: var(--primary-font);
+  cursor: pointer;
+  transition: var(--transition-smooth);
+  margin-top: 20px;
+}
+
+.submit-btn:hover {
+  background: var(--accent-color);
+}
